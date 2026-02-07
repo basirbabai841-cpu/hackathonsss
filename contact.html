@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Empower Local | Get Involved & Contact Us</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/boxicon.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+
+    <style>
+        :root { 
+            --primary-gold: #FFB800; 
+            --deep-blue: #0F172A; 
+            --accent-blue: #2563EB;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Figma-Style Header */
+        .contact-banner {
+            background: linear-gradient(135deg, var(--deep-blue) 0%, #1e293b 100%);
+            border-bottom-right-radius: 80px;
+            color: white;
+            padding: 100px 0;
+        }
+
+        /* Glassmorphism Contact Cards */
+        .info-card {
+            background: #ffffff;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-submit {
+            background-color: var(--primary-gold) !important;
+            color: var(--deep-blue) !important;
+            font-weight: 700;
+            border: none;
+            padding: 15px 40px;
+            transition: 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: var(--deep-blue) !important;
+            color: white !important;
+        }
+
+        .form-control {
+            border-radius: 12px;
+            padding: 15px;
+            border: 1px solid #cbd5e1;
+        }
+        
+        .map-container {
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="main_nav" class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand h1 fw-bold" href="index.html">
+                <span class="text-dark">EMPOWER</span><span style="color: var(--primary-gold);">LOCAL</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="about.html">Our Mission</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="work.html">Our Impact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-dark ms-lg-3 rounded-pill px-4" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-banner">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Let’s Start a <span style="color: var(--primary-gold);">Conversation</span></h1>
+                    <p class="lead opacity-75">Whether you want to volunteer, partner with us, or need assistance, our team in Quetta is ready to listen and act. Every message is a step toward a more inclusive society.</p>
+                </div>
+                <div class="col-lg-5 ms-auto d-none d-lg-block">
+                    <img src="assets/img/banner-img-01.svg" class="img-fluid" style="filter: drop-shadow(0 20px 30px rgba(0,0,0,0.3));">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5 mt-n5">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="info-card p-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-light p-3 rounded-circle me-3"><i class='bx bxs-map bx-sm text-primary'></i></div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">Visit Our Hub</h5>
+                            <p class="text-muted mb-0 small">Balochistan Support Center, Quetta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card p-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-light p-3 rounded-circle me-3"><i class='bx bxs-envelope bx-sm text-primary'></i></div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">Email Us</h5>
+                            <p class="text-muted mb-0 small">support@empowerlocal.pk</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card p-4 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-light p-3 rounded-circle me-3"><i class='bx bxs-phone-call bx-sm text-primary'></i></div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">Call for Support</h5>
+                            <p class="text-muted mb-0 small">+92 (81) 2345 678</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container mt-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110204.62121708899!2d66.92097036495535!3d30.225725666751225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ed2de2cfe030721%3A0x33470725c8332f1b!2sQuetta%2C%20Balochistan%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="bg-white p-5 rounded-4 shadow-sm border">
+                    <h2 class="fw-bold mb-4">Send us a Message</h2>
+                    <p class="text-muted mb-5">Have a question about our CNIC support programs or vocational training? Fill out the form below and our regional coordinator will get back to you within 24 hours.</p>
+                    
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Full Name</label>
+                            <input type="text" class="form-control" placeholder="e.g. Ahmed Ali">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Email Address</label>
+                            <input type="email" class="form-control" placeholder="name@example.com">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="+92 300 0000000">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">I am interested in...</label>
+                            <select class="form-select form-control">
+                                <option>Volunteering</option>
+                                <option>Legal Identity Support</option>
+                                <option>Vocational Training</option>
+                                <option>Corporate Partnership</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mt-4">
+                            <label class="form-label fw-semibold">Your Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Tell us how we can help..."></textarea>
+                        </div>
+                        <div class="col-12 text-end mt-4">
+                            <button type="submit" class="btn btn-submit rounded-pill">Send Message <i class='bx bx-send ms-2'></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary py-5 mt-5">
+        <div class="container text-white py-4">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h4 class="fw-bold">EMPOWER<span style="color: var(--primary-gold);">LOCAL</span></h4>
+                    <p class="opacity-75 mt-3">Changing lives in Quetta through inclusion and opportunity. Join the movement.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="text-white"><i class='bx bxl-facebook bx-sm'></i></a>
+                        <a href="#" class="text-white"><i class='bx bxl-twitter bx-sm'></i></a>
+                        <a href="#" class="text-white"><i class='bx bxl-instagram bx-sm'></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-2">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled opacity-75 mt-3">
+                        <li><a href="about.html" class="text-white text-decoration-none">Our Story</a></li>
+                        <li><a href="work.html" class="text-white text-decoration-none">Success Stories</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold">Newsletter</h5>
+                    <p class="small opacity-75">Receive updates on our social impact projects.</p>
+                    <div class="input-group">
+                        <input type="text" class="form-control rounded-start-pill" placeholder="Email Address">
+                        <button class="btn btn-warning rounded-end-pill px-4">Join</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
